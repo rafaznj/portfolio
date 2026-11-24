@@ -20,6 +20,7 @@ export const projects = [
       "NestJS",
       "PostgreSQL",
       "Drizzle ORM",
+      "Jest",
     ],
     demoUrl: "https://ticksy.rafaelsena.dev",
     repoUrl: "https://github.com/rafaznj/ticksy",
@@ -47,4 +48,5 @@ export const stackDots: Record<string, string> = {
   "Drizzle ORM": "bg-lime-400",
   JavaScript: "bg-yellow-500",
   "Node.js": "bg-green-600",
+  Jest: "bg-pink-500",
 };

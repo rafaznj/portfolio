@@ -22,6 +22,7 @@ export function ProjectsPage() {
               title={t(`projects.data.${id}.title`)}
               description={t(`projects.data.${id}.description`)}
               about={t(`projects.data.${id}.about`)}
+              architecturePoints={t(`projects.data.${id}.architecturePoints`)}
               functions={t(`projects.data.${id}.functions`)}
               logo={logo}
               demoMedia={{ light: lightImage, dark: darkImage }}

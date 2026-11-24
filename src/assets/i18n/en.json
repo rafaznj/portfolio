@@ -52,47 +52,50 @@
     "title": "Oops, wrong turn!"
   },
   "projects": {
-    "title": "Each project represents an idea brought to life, a challenge turned into an opportunity, and another step in my creative journey.",
-    "cta": "Explore below some of the work that reflects this journey.",
-    "viewProject": "View project",
-    "close": "Close",
-    "stack": "Stack",
     "about": "About",
-    "functions": "Functions",
+    "architecture": "Engineering Highlights",
+    "close": "Close",
+    "cta": "Explore below some of the work that reflects this journey.",
     "data": {
       "termo-clone": {
-        "description": "A complete clone of Termo, the Brazilian Wordle.",
-        "title": "Termo Clone",
         "about": "Termo became a hugely popular game with a strong daily routine around it. It was common to open the game and share the result with a group of friends, comparing who solved it in fewer guesses that day.\n\nThat familiarity with the game is what sparked the desire to build the logic behind it, word validation, the letter-by-letter feedback calculation, and the Duet and Quartet modes, where several boards are solved at the same time using the same keyboard. A way to turn that daily habit into a complete technical project.",
-        "functions": "Features three game modes: Solo, Duet, and Quartet. In multiplayer-board modes, players must discover two or four words simultaneously using the same guesses and virtual keyboard. Each attempt is evaluated independently across all boards, with a letter-by-letter feedback system that also accounts for repeated letters in the target words.\n\nThe experience also includes an interactive interface with light and dark themes, Portuguese and English language switching, and sound controls. Players can access a visual guide explaining the rules and demonstrating each type of letter feedback at any point during the game. Once a game ends, a results screen reveals the target words and displays the outcome for each board, allowing players to achieve different results within the same round."
+        "architecturePoints": "",
+        "description": "A complete clone of Termo, the Brazilian Wordle.",
+        "functions": "Features three game modes: Solo, Duet, and Quartet. In multiplayer-board modes, players must discover two or four words simultaneously using the same guesses and virtual keyboard. Each attempt is evaluated independently across all boards, with a letter-by-letter feedback system that also accounts for repeated letters in the target words.\n\nThe experience also includes an interactive interface with light and dark themes, Portuguese and English language switching, and sound controls. Players can access a visual guide explaining the rules and demonstrating each type of letter feedback at any point during the game. Once a game ends, a results screen reveals the target words and displays the outcome for each board, allowing players to achieve different results within the same round.",
+        "title": "Termo Clone"
       },
       "ticksy": {
-        "description": "Help desk system to create, assign and track support tickets, with metrics dashboard and notifications.",
-        "title": "Ticksy",
         "about": "Ticksy started as a personal project driven by my interest in building a realistic support management system. I wanted to go beyond basic CRUD operations and explore how a full-stack application works in practice, bringing together ticket management, role-based access control, notifications and structured workflows.",
-        "functions": "Manages the entire support ticket lifecycle, from submission to assignment and resolution. The system provides role-specific experiences: employees can submit requests and track their progress, technical assistance teams handle their assigned tickets, and administrators manage users, distribute tickets, and monitor operational metrics. Ticket listings include pagination and actions tailored to each user's permissions.\n\nThe dashboard provides ticket status indicators and recent activity, with additional charts that allow administrators to monitor ticket distribution. To keep everyone informed, the system delivers individual real-time notifications about new tickets, assignments, and status changes, with per-user read tracking. The application also allows users to edit their profile information and personalize their experience by switching between light and dark themes and Portuguese and English."
+        "architecturePoints": "Modular monolith with well-defined responsibilities, explicit contracts, and dependency injection using NestJS on the backend and InversifyJS on the frontend.\nScheduled task (Cron Job) for automated ticket assignment, using load balancing and a limit of up to 5 concurrent tickets per technician.\nPersistence layer built with Drizzle ORM and PostgreSQL, featuring type-safe queries and database integration.\nReal-time notifications powered by Server-Sent Events (SSE), with typed events and unidirectional communication between server and clients.\nUnit tests with Jest and mocks to isolate business rules and reduce dependencies on external infrastructure.",
+        "description": "Help desk system to create, assign and track support tickets, with metrics dashboard and notifications.",
+        "functions": "Manages the entire support ticket lifecycle, from submission to assignment and resolution. The system provides role-specific experiences: employees can submit requests and track their progress, technical assistance teams handle their assigned tickets, and administrators manage users, distribute tickets, and monitor operational metrics. Ticket listings include pagination and actions tailored to each user's permissions.\n\nThe dashboard provides ticket status indicators and recent activity, with additional charts that allow administrators to monitor ticket distribution. To keep everyone informed, the system delivers individual real-time notifications about new tickets, assignments, and status changes, with per-user read tracking. The application also allows users to edit their profile information and personalize their experience by switching between light and dark themes and Portuguese and English.",
+        "title": "Ticksy"
       }
     },
+    "functions": "Functions",
+    "stack": "Stack",
+    "title": "Each project represents an idea brought to life, a challenge turned into an opportunity, and another step in my creative journey.",
+    "viewProject": "View project",
     "visitRepository": "Visit repository",
     "visitWebsite": "Visit website"
   },
   "skills": {
-    "title": "The tools and technologies I work with to bring ideas to life, solve problems and build meaningful digital experiences. I'm always exploring new ways to learn, improve and expand my skill set.",
-    "frontend": {
-      "title": "Front-end",
-      "description": "Dynamic interfaces and interactive experiences."
-    },
     "backend": {
-      "title": "Back-end",
-      "description": "APIs, services and cloud infrastructure."
+      "description": "APIs, services and cloud infrastructure.",
+      "title": "Back-end"
     },
     "database": {
-      "title": "Database",
-      "description": "Relational databases and data mapping."
+      "description": "Relational databases and data mapping.",
+      "title": "Database"
     },
+    "frontend": {
+      "description": "Dynamic interfaces and interactive experiences.",
+      "title": "Front-end"
+    },
+    "title": "The tools and technologies I work with to bring ideas to life, solve problems and build meaningful digital experiences. I'm always exploring new ways to learn, improve and expand my skill set.",
     "tools": {
-      "title": "Tools",
-      "description": "Version control, containers and prototyping."
+      "description": "Version control, containers and prototyping.",
+      "title": "Tools"
     }
   }
 }

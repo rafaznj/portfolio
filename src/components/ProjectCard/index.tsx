@@ -18,6 +18,7 @@ type ProjectCardProps = {
   stack: readonly string[];
   demoUrl?: string;
   repoUrl?: string;
+  architecturePoints?: string | string[];
 };
 
 const actionPrimary = `inline-flex items-center justify-center gap-2 rounded border px-4 py-2 text-sm font-medium transition-transform active:scale-95 border-zinc-900 bg-zinc-900 text-white hover:border-zinc-700 dark:border-zinc-100 dark:bg-zinc-100 dark:text-zinc-950 dark:hover:border-zinc-300 ${focus}`;
@@ -33,6 +34,7 @@ export function ProjectCard({
   stack,
   demoUrl,
   repoUrl,
+  architecturePoints,
 }: ProjectCardProps) {
   const { t } = useTranslation();
   const { resolvedTheme } = useTheme();
@@ -44,6 +46,12 @@ export function ProjectCard({
   const openDialog = () => {
     dialogRef.current?.showModal();
   };
+
+  const points = Array.isArray(architecturePoints)
+    ? architecturePoints
+    : architecturePoints
+      ? architecturePoints.split("\n").filter(Boolean)
+      : [];
 
   const closeDialog = () => {
     dialogRef.current?.close();
@@ -76,9 +84,7 @@ export function ProjectCard({
             <h2 className="font-mono text-base font-semibold tracking-tight text-zinc-950 dark:text-white">
               {title}
             </h2>
-            <p className="text-sm leading-relaxed text-zinc-500 dark:text-zinc-400">
-              {description}
-            </p>
+            <p className="text-sm text-justify text-zinc-500 dark:text-zinc-400">{description}</p>
           </div>
 
           <button
@@ -160,6 +166,22 @@ export function ProjectCard({
                 <p className="text-sm text-justify leading-relaxed text-zinc-600 dark:text-zinc-400 whitespace-pre-line">
                   {about}
                 </p>
+              </div>
+            )}
+
+            {points.length > 0 && (
+              <div className="flex flex-col gap-2">
+                <h3 className="font-mono text-xs font-medium uppercase tracking-widest text-zinc-950 dark:text-white">
+                  {t("projects.architecture")}
+                </h3>
+                <ul className="flex flex-col gap-1.5 text-sm text-zinc-600 dark:text-zinc-400">
+                  {points.map((point, index) => (
+                    <li key={index} className="flex items-start gap-2">
+                      <span className="mt-1.5 size-1.5 shrink-0 rounded-full bg-zinc-400 dark:bg-zinc-600" />
+                      <span className="text-justify">{point}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
             )}
 
