@@ -1,7 +1,6 @@
 export const experience = [
   {
     id: "cepedi",
-    location: "Brasil",
     positions: [
       {
         id: "internship",

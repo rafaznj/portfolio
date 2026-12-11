@@ -7,7 +7,7 @@
         "ifba": {
           "degree": "Bacharelado em Sistemas de Informação",
           "institution": "Instituto Federal de Educação, Ciência e Tecnologia da Bahia - IFBA",
-          "period": "2026 — Presente"
+          "period": "Ago. 2026 — Presente"
         }
       },
       "inProgress": "Em andamento",
@@ -18,6 +18,7 @@
       "data": {
         "cepedi": {
           "name": "CEPEDI – Centro de Pesquisa, Desenvolvimento Tecnológico e Inovação",
+          "location": "Brasil",
           "positions": {
             "internship": {
               "description": "Desenvolvo e mantenho sistemas web que apoiam operações reais de negócio, desde plataformas com milhares de usuários até ERPs que estruturam processos produtivos e operacionais na indústria.",

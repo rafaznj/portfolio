@@ -49,7 +49,7 @@ export function HomePage() {
           <a
             href={cv}
             download="Rafael-Sena-CV.pdf"
-            className={`inline-flex items-center gap-3 rounded px-4 py-2 ring-1 ring-zinc-900 transition-transform active:scale-95 dark:ring-zinc-100 ${focus}`}
+            className={`inline-flex items-center gap-3 rounded px-4 py-2 ring-1 ring-zinc-900 transition-[background-color,border-color,box-shadow,transform] duration-200 ease-out hover:-translate-y-0.5 hover:bg-zinc-900 hover:text-white hover:shadow-md active:scale-95 dark:ring-zinc-100 dark:hover:bg-zinc-100 dark:hover:text-zinc-950 motion-reduce:transition-none motion-reduce:hover:translate-y-0 motion-reduce:active:scale-100 ${focus}`}
           >
             <LuFileText aria-hidden="true" className="size-5" />
             {t("hero.contact.cv")}

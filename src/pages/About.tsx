@@ -19,11 +19,11 @@ export function AboutPage() {
 
       <Section title={t("about.experience.title")} icon={LuBriefcase}>
         <TimelineExperience>
-          {experience.map(({ id, location, positions }, index) => (
+          {experience.map(({ id, positions }, index) => (
             <TimelineCompany
               key={id}
               name={t(`about.experience.data.${id}.name`)}
-              location={location}
+              location={t(`about.experience.data.${id}.location`)}
               isLast={index === experience.length - 1}
               current={positions.some((p) => p.current)}
             >
