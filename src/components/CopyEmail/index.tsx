@@ -20,15 +20,19 @@ export function CopyEmail() {
   }
 
   return (
-    <div className="flex items-center gap-3">
+    <div className="flex w-fit max-w-full min-w-0 items-center gap-1 sm:gap-2">
       {copied ? (
-        <BsMailboxFlag aria-hidden="true" className="size-5 shrink-0" />
+        <BsMailboxFlag aria-hidden="true" className="hidden size-5 shrink-0 sm:block" />
       ) : (
-        <BsMailbox aria-hidden="true" className="size-5 shrink-0" />
+        <BsMailbox aria-hidden="true" className="hidden size-5 shrink-0 sm:block" />
       )}
 
-      <span>{email}</span>
-      <button type="button" onClick={copy} className={iconButton}>
+      <span className="whitespace-nowrap text-[0.6875rem] sm:text-sm">{email}</span>
+      <button
+        type="button"
+        onClick={copy}
+        className={iconButton}
+      >
         {copied ? (
           <LuCheck aria-hidden="true" className="size-5" />
         ) : (
@@ -37,7 +41,7 @@ export function CopyEmail() {
       </button>
       <span
         role="status"
-        className={copied ? "text-sm text-zinc-500 dark:text-zinc-400" : "sr-only"}
+        className="sr-only"
       >
         {copied ? t("hero.contact.copyEmail") : ""}
       </span>

@@ -23,8 +23,8 @@ export function HomePage() {
           …
         </Link>
       </p>
-      <div className="mt-30 flex flex-wrap items-center justify-between gap-x-6 gap-y-4 text-left">
-        <div className="flex items-center gap-2">
+      <div className="mt-30 flex flex-wrap items-center justify-between gap-x-6 gap-y-4 text-left min-[360px]:max-sm:flex-nowrap min-[360px]:max-sm:items-start min-[360px]:max-sm:gap-x-2">
+        <div className="flex items-center gap-1 sm:gap-2">
           <a
             href="https://github.com/rafaznj"
             target="_blank"
@@ -43,7 +43,7 @@ export function HomePage() {
           </a>
         </div>
 
-        <div className="flex flex-wrap items-center gap-x-6 gap-y-4">
+        <div className="flex w-full min-w-0 flex-wrap items-center justify-end gap-x-6 gap-y-4 max-sm:gap-x-3 min-[360px]:max-sm:w-auto sm:w-auto">
           <CopyEmail />
 
           <a

@@ -218,7 +218,7 @@ export function TimelineExperience({ children }: { children: ReactNode }) {
           <svg
             ref={svgRef}
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 z-0"
+            className="pointer-events-none absolute inset-0 z-0 w-full"
             style={{ height: svgHeight }}
             preserveAspectRatio="none"
           >

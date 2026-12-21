@@ -9,7 +9,7 @@ export function SkillsPage() {
     <div className="-mb-8 flex flex-col gap-5 sm:-mb-12">
       <p className="text-justify text-md font-medium">{t("skills.title")}</p>
 
-      <ul className="mt-4 flex flex-col gap-3 overflow-y-auto overscroll-contain p-px pb-1 sm:max-h-[calc(100dvh-20rem)] sm:gap-4 sm:pr-2 sm:pb-1 sm:[scrollbar-color:var(--color-zinc-400)_transparent] sm:scrollbar-thin dark:sm:[scrollbar-color:var(--color-zinc-600)_transparent]">
+      <ul className="mt-4 flex max-h-[calc(100dvh-27rem)] flex-col gap-3 overflow-y-auto overscroll-contain p-px pb-1 sm:max-h-[calc(100dvh-20rem)] sm:gap-4 sm:pr-2 sm:pb-1 sm:[scrollbar-color:var(--color-zinc-400)_transparent] sm:scrollbar-thin dark:sm:[scrollbar-color:var(--color-zinc-600)_transparent]">
         {skillSections.map(({ id, icon, skills }) => (
           <li key={id}>
             <SkillCard

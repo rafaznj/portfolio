@@ -19,13 +19,13 @@ export function TimelinePosition({
     <li
       data-timeline-item
       data-active={current ? "true" : "false"}
-      className="relative min-w-0 snap-start scroll-mt-3 pl-6"
+      className="relative z-10 min-w-0 snap-start scroll-mt-3 pl-5"
     >
       <span
         data-bullet="position"
         aria-hidden="true"
         className="
-          absolute left-0 top-1.5 z-10 size-2.5
+          absolute -left-7 top-1.5 z-10 size-2.5
           rounded-full ring-2 ring-white
           bg-zinc-300
           transition-colors duration-200
