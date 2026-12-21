@@ -22,9 +22,9 @@ export function CopyEmail() {
   return (
     <div className="flex w-fit max-w-full min-w-0 items-center gap-1 sm:gap-2">
       {copied ? (
-        <BsMailboxFlag aria-hidden="true" className="hidden size-5 shrink-0 sm:block" />
+        <BsMailboxFlag aria-hidden="true" className="size-4 shrink-0 sm:size-5" />
       ) : (
-        <BsMailbox aria-hidden="true" className="hidden size-5 shrink-0 sm:block" />
+        <BsMailbox aria-hidden="true" className="size-4 shrink-0 sm:size-5" />
       )}
 
       <span className="whitespace-nowrap text-[0.6875rem] sm:text-sm">{email}</span>

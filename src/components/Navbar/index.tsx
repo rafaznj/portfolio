@@ -78,7 +78,7 @@ export function Navbar() {
             </Link>
           )}
 
-          <div className="flex flex-col items-center gap-1 whitespace-nowrap text-center md:items-start md:text-left">
+          <div className="flex flex-col items-start gap-1 whitespace-nowrap text-left">
             <span
               ref={ref}
               onMouseEnter={() => {
